@@ -1,0 +1,7 @@
+{
+  "percentile_threshold": 0.007175156331359036,
+  "pot_threshold": 0.012719684049491174,
+  "percentile_quantile": 0.99,
+  "pot_initial_quantile": 0.95,
+  "pot_tail_probability": 0.01
+}

@@ -1,0 +1,11 @@
+{
+  "train_samples": 11901,
+  "window_size": 100,
+  "channels": 8,
+  "epochs_tcn": 8,
+  "epochs_lstm": 3,
+  "tcn_final_loss": 0.003968797895463249,
+  "lstm_final_loss": 0.0003951423916767227,
+  "tcn_training_seconds": 139.3253002166748,
+  "lstm_training_seconds": 38.73636794090271
+}

@@ -1,0 +1,15 @@
+{
+  "dataset_used": "NASA_SMAP",
+  "data_source": "synthetic_fallback",
+  "window_size": 100,
+  "train_shape": [
+    9520,
+    100,
+    8
+  ],
+  "test_shape": [
+    2381,
+    100,
+    8
+  ]
+}

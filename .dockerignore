@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb
+.venv/
+venv/
+.env
+.git/
+.gitignore
+models/
+results/
+data/processed/
